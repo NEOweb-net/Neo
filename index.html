@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teka-Teki Dunia Fantasi</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0a0a0a, #000);
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    color: #e50914;
+    text-shadow: 0 0 10px #e50914;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  .opsi {
+    display: block;
+    margin: 15px auto;
+    padding: 12px 25px;
+    width: 260px;
+    background: #222;
+    color: white;
+    border: 2px solid #e50914;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+
+  .opsi:hover {
+    background: #e50914;
+    box-shadow: 0 0 10px #e50914;
+  }
+
+  #hasil {
+    margin-top: 20px;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+  <h1>✨ Teka-Teki Dunia Fantasi ✨</h1>
+  <p>Dalam legenda kuno, benda apa yang dipercaya dapat menyala ketika keberanian sejati muncul?</p>
+
+  <button class="opsi" onclick="jawab('crystal')">A. Crystal</button>
+  <button class="opsi" onclick="jawab('leaf')">B. Leaf</button>
+  <button class="opsi" onclick="jawab('leflame')">C. Le Flame</button>
+  <button class="opsi" onclick="jawab('breeze')">D. Breeze</button>
+
+  <div id="hasil"></div>
+
+<script>
+function jawab(pilihan) {
+  const hasil = document.getElementById("hasil");
+
+  if (pilihan === "crystal") {
+    hasil.innerHTML = "✅ Benar! Kristal sering dikaitkan dengan energi murni dalam legenda.";
+  } else if (pilihan === "leflame") {
+    // Teleport ke halaman showtime
+    window.location.href = "showtime.html";
+  } else {
+    hasil.innerHTML = "❌ Bukan itu. Coba pikirkan benda yang lebih bercahaya.";
+  }
+}
+</script>
+
+</body>
+</html>

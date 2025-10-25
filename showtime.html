@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Show Time</title>
+<style>
+  body {
+    background: black;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    color: #ff2a2a;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0 0 15px #ff0000;
+    animation: fadeIn 2s ease-in-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    animation: glow 2s infinite;
+  }
+
+  @keyframes glow {
+    0%, 100% { text-shadow: 0 0 15px #ff0000; }
+    50% { text-shadow: 0 0 35px #ff3b3b; }
+  }
+
+  video {
+    width: 400px;
+    border-radius: 14px;
+    box-shadow: 0 0 40px #ff0000;
+  }
+
+  #back {
+    margin-top: 25px;
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff3030;
+    transition: 0.3s;
+  }
+
+  #back:hover {
+    background: #ff4040;
+  }
+</style>
+</head>
+<body>
+  <h1>🔥 It's Show Time 🔥</h1>
+
+  <video id="vid" autoplay controls>
+    <source src="wizard.mp4" type="video/mp4">
+    Browser kamu tidak mendukung video.
+  </video>
+
+  <button id="back" onclick="window.location.href='index.html'">Kembali</button>
+</body>
+</html>
